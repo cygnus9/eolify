@@ -1,6 +1,6 @@
 [package]
 name = "eolify"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2021"
 rust-version = "1.81"
 authors = ["Mark Swaanenburg"]
@@ -20,8 +20,8 @@ exclude = ["fuzz"]
 [dependencies]
 futures-io = { version = "0.3.31", optional = true }
 memchr = { version = "2.7", default-features = false }
-pin-project-lite = { version = "0.2.16", optional = true }
-tokio = { version = "1.48.0", default-features = false, optional = true }
+pin-project-lite = { version = "0.2.19", optional = true }
+tokio = { version = "1.53.4", default-features = false, optional = true }
 
 [dev-dependencies]
 criterion = "0.8.2"
@@ -29,10 +29,10 @@ futures-util = { version = "0.3.31", default-features = false, features = ["io"]
 macro_rules_attribute = "0.2.3"
 newline-converter = "0.3.0"
 newline_normalizer = "0.1.6"
-proptest = "1.8.0"
-regex = "1.12.2"
+proptest = "1.12.0"
+regex = "1.13.2"
 smol-macros = "0.1.1"
-tokio = { version = "1.48.0", default-features = false, features = ["fs", "io-util", "macros", "rt"] }
+tokio = { version = "1.53.4", default-features = false, features = ["fs", "io-util", "macros", "rt"] }
 
 [[bench]]
 name = "throughput"

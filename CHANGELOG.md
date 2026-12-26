@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.5.1]
+
+- Update dependencies to address security advisories without changing the
+  public API or the library's Rust 1.81 minimum.
+
 ## [0.5.0] - 2026-10-25
 
 ### no_std support
